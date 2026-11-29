@@ -1,0 +1,8 @@
+{
+  "appId": "com.rios.aobing.desktop",
+  "productName": "敖丙桌面",
+  "copyright": "Copyright © 2026 Rios敖丙",
+  "directories": {"output": "installer"},
+  "win": {"target": [{"target": "nsis", "arch": ["x64"]}], "icon": "assets/icon.ico", "signAndEditExecutable": false, "artifactName": "敖丙桌面-Setup-${version}.${ext}"},
+  "nsis": {"oneClick": false, "perMachine": false, "allowElevation": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "createStartMenuShortcut": true, "shortcutName": "敖丙桌面", "uninstallDisplayName": "敖丙桌面", "deleteAppDataOnUninstall": false, "installerLanguages": ["zh_CN"], "language": "2052", "installerIcon": "assets/icon.ico", "uninstallerIcon": "assets/icon.ico", "runAfterFinish": true}
+}

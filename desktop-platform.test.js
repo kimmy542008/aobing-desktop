@@ -1,0 +1,3 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {windowOptions,configureMacDesktop}=require('./desktop-platform');
+test('macOS uses desktop window while Windows keeps native attachment',()=>{assert.deepEqual(windowOptions('darwin'),{type:'desktop'});assert.deepEqual(windowOptions('win32'),{});});
+test('Mac video sits at desktop level and remains outside fullscreen spaces',()=>{const calls=[];configureMacDesktop({setAlwaysOnTop:(...args)=>calls.push(args),setVisibleOnAllWorkspaces:(...args)=>calls.push(args)});assert.deepEqual(calls,[[true,'desktop',1],[true,{visibleOnFullScreen:false,skipTransformProcessType:true}]]);});

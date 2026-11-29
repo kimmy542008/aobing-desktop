@@ -1,0 +1,39 @@
+{
+  "application": {
+    "name": "敖丙桌面",
+    "author": "Rios敖丙",
+    "version": "0.3.0",
+    "packaged": false
+  },
+  "environment": {
+    "platform": "win32",
+    "architecture": "x64",
+    "release": "10.0.26300",
+    "windowsBuild": "Windows 11 Pro",
+    "cpus": 24,
+    "memoryGB": 63
+  },
+  "displays": [],
+  "desktop": {
+    "process64": true,
+    "os64": true,
+    "powershell": "5.1.26100.9711",
+    "layout": "progman-child",
+    "desktopHost": 198502,
+    "windows": "WorkerW:134324:visible=False:size=121x0:icons=False; WorkerW:67756:visible=False:size=121x0:icons=False; WorkerW:66286:visible=False:size=121x0:icons=False; WorkerW:66168:visible=False:size=121x0:icons=False; WorkerW:66100:visible=False:size=121x0:icons=False; WorkerW:66068:visible=False:size=121x0:icons=False; WorkerW:66070:visible=False:size=121x0:icons=False; WorkerW:65920:visible=False:size=121x0:icons=False; WorkerW:65906:visible=False:size=0x0:icons=False; WorkerW:65904:visible=False:size=121x0:icons=False; WorkerW:131364:visible=False:size=121x0:icons=False; WorkerW:131358:visible=False:size=121x0:icons=False; WorkerW:132856:visible=False:size=121x0:icons=False; Progman:65886:visible=True:size=4096x1152:icons=True"
+  },
+  "selectedMedia": null,
+  "assignments": [],
+  "requirements": {
+    "desktop": "Windows 10/11 x64, normal Explorer desktop, bundled Electron and Windows PowerShell 5.1. No JONSBO/GIGABYTE driver required.",
+    "jonsbo": "Only for compatible case screens: original USB driver and installed JONSBO display SDK; .NET Framework 4.x for bridge.",
+    "lighting": "Separate from desktop playback; supported lighting controller/backend required."
+  },
+  "logs": [
+    {
+      "name": "wallpaper.log",
+      "text": "{\"time\":\"2026-10-24T23:37:49.499Z\",\"event\":\"test-error\",\"error\":\"可读中文错误\"}\n"
+    }
+  ],
+  "privacy": "This report is saved locally and is not automatically uploaded. Review logs before sharing."
+}

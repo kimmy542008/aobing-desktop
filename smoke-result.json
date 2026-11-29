@@ -1,0 +1,38 @@
+{
+  "title": "敖丙桌面",
+  "heading": "壁纸库",
+  "bridge": true,
+  "cards": 0,
+  "desktopAttach": true,
+  "videoBefore": {
+    "ready": 4,
+    "width": 1920,
+    "paused": false,
+    "currentTime": 0.667121,
+    "frames": 20,
+    "visibility": "visible",
+    "electronVisible": true,
+    "nonBlackPixels": 2055,
+    "pid": 51600
+  },
+  "video": {
+    "ready": 4,
+    "width": 1920,
+    "paused": false,
+    "currentTime": 2.194495,
+    "frames": 57,
+    "visibility": "visible",
+    "electronVisible": true,
+    "nonBlackPixels": 2087,
+    "pid": 51600
+  },
+  "decodedFramesAdvance": true,
+  "videoHasColor": true,
+  "processIsolation": true,
+  "controllerPid": 18000,
+  "controllerBoundsUnchanged": true,
+  "controllerInteractive": true,
+  "afterApplyCapture": true,
+  "replaceWallpaper": true,
+  "stopped": true
+}

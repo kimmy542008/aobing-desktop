@@ -1,0 +1,116 @@
+{
+  "devices": [
+    {
+      "id": "jonsbo-serial",
+      "label": "乔思伯长条屏",
+      "transport": "serial",
+      "vid": "33C3",
+      "pid": "F101",
+      "connected": true,
+      "address": "COM3",
+      "sdkInstalled": true,
+      "running": true,
+      "frames": 528,
+      "details": {
+        "type": "ready",
+        "transport": "serial",
+        "width": 462,
+        "height": 1920,
+        "model": "VMAXB16",
+        "identity": "VMAXB160462*1920S262501487"
+      },
+      "error": null,
+      "busy": false
+    },
+    {
+      "id": "jonsbo-usb",
+      "label": "乔思伯方形屏",
+      "transport": "sdk",
+      "vid": "345F",
+      "pid": "9132",
+      "connected": true,
+      "address": "C:\\Users\\liao5\\AppData\\Local\\JONSBO-AIO\\dll\\x64\\MSDISPLAYSDKWRRAPER.dll",
+      "sdkInstalled": true,
+      "running": true,
+      "frames": 473,
+      "details": {
+        "type": "ready",
+        "transport": "sdk",
+        "width": 480,
+        "height": 480,
+        "device": 33516672,
+        "identity": "VMAXA050480*0480S262401834",
+        "modes": [
+          [
+            1920,
+            1080,
+            60
+          ],
+          [
+            1680,
+            1050,
+            60
+          ],
+          [
+            1440,
+            900,
+            60
+          ],
+          [
+            1280,
+            1024,
+            60
+          ],
+          [
+            1280,
+            960,
+            60
+          ],
+          [
+            1280,
+            800,
+            60
+          ],
+          [
+            1280,
+            720,
+            60
+          ],
+          [
+            1152,
+            864,
+            60
+          ],
+          [
+            1024,
+            768,
+            60
+          ],
+          [
+            800,
+            600,
+            60
+          ],
+          [
+            640,
+            480,
+            60
+          ]
+        ]
+      },
+      "error": null,
+      "busy": false
+    }
+  ],
+  "vendorRunning": false,
+  "benchmark": [
+    {
+      "id": "jonsbo-serial",
+      "framesPerSecond": 23.8
+    },
+    {
+      "id": "jonsbo-usb",
+      "framesPerSecond": 23.6
+    }
+  ]
+}

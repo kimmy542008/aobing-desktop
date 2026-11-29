@@ -1,0 +1,59 @@
+{
+  "phase": "verify",
+  "playing": 1,
+  "items": 1,
+  "favorite": true,
+  "fit": "contain",
+  "selectedId": "ca4e4662-7dc1-4ad3-aa9a-cabe30e79a94",
+  "active": {
+    "3716090656": "ca4e4662-7dc1-4ad3-aa9a-cabe30e79a94"
+  },
+  "crops": {
+    "3716090656": {
+      "ca4e4662-7dc1-4ad3-aa9a-cabe30e79a94": {
+        "x": 0.2,
+        "y": 0.15,
+        "width": 0.5,
+        "height": 0.6
+      }
+    }
+  },
+  "before": {
+    "ready": 4,
+    "width": 1920,
+    "paused": false,
+    "currentTime": 0.68843,
+    "frames": 21,
+    "visibility": "visible",
+    "electronVisible": true,
+    "nonBlackPixels": 1774,
+    "pid": 52516
+  },
+  "after": {
+    "ready": 4,
+    "width": 1920,
+    "paused": false,
+    "currentTime": 2.017796,
+    "frames": 53,
+    "visibility": "visible",
+    "electronVisible": true,
+    "nonBlackPixels": 1806,
+    "pid": 52516
+  },
+  "layouts": [
+    {
+      "width": 988,
+      "buttonLeft": 832.625,
+      "buttonRight": 950.8000030517578,
+      "overflow": false,
+      "author": "作者：Rios敖丙　·　微信：liao542008"
+    },
+    {
+      "width": 1266,
+      "buttonLeft": 1101.0250244140625,
+      "buttonRight": 1219.2000274658203,
+      "overflow": false,
+      "author": "作者：Rios敖丙　·　微信：liao542008"
+    }
+  ]
+}

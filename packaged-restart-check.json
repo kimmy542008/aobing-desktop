@@ -1,0 +1,100 @@
+{
+  "seed": {
+    "phase": "seed",
+    "playing": 1,
+    "items": 1,
+    "favorite": true,
+    "fit": "contain",
+    "selectedId": "0ff6c4f8-8e48-4d84-b590-53ef85363687",
+    "active": {
+      "405833149": "0ff6c4f8-8e48-4d84-b590-53ef85363687"
+    },
+    "before": {
+      "ready": 4,
+      "width": 1920,
+      "paused": false,
+      "currentTime": 2.059724,
+      "frames": 54,
+      "visibility": "visible",
+      "electronVisible": true,
+      "nonBlackPixels": 2081,
+      "pid": 30936
+    },
+    "after": {
+      "ready": 4,
+      "width": 1920,
+      "paused": false,
+      "currentTime": 3.520601,
+      "frames": 88,
+      "visibility": "visible",
+      "electronVisible": true,
+      "nonBlackPixels": 2074,
+      "pid": 30936
+    },
+    "layouts": [
+      {
+        "width": 988,
+        "buttonLeft": 832.625,
+        "buttonRight": 950.8000030517578,
+        "overflow": false,
+        "author": "作者：Rios敖丙　·　微信：liao542008"
+      },
+      {
+        "width": 1266,
+        "buttonLeft": 1101.0250244140625,
+        "buttonRight": 1219.2000274658203,
+        "overflow": false,
+        "author": "作者：Rios敖丙　·　微信：liao542008"
+      }
+    ]
+  },
+  "verify": {
+    "phase": "verify",
+    "playing": 1,
+    "items": 1,
+    "favorite": true,
+    "fit": "contain",
+    "selectedId": "0ff6c4f8-8e48-4d84-b590-53ef85363687",
+    "active": {
+      "405833149": "0ff6c4f8-8e48-4d84-b590-53ef85363687"
+    },
+    "before": {
+      "ready": 4,
+      "width": 1920,
+      "paused": false,
+      "currentTime": 1.738156,
+      "frames": 46,
+      "visibility": "visible",
+      "electronVisible": true,
+      "nonBlackPixels": 2072,
+      "pid": 52148
+    },
+    "after": {
+      "ready": 4,
+      "width": 1920,
+      "paused": false,
+      "currentTime": 3.196329,
+      "frames": 81,
+      "visibility": "visible",
+      "electronVisible": true,
+      "nonBlackPixels": 2073,
+      "pid": 52148
+    },
+    "layouts": [
+      {
+        "width": 988,
+        "buttonLeft": 832.625,
+        "buttonRight": 950.8000030517578,
+        "overflow": false,
+        "author": "作者：Rios敖丙　·　微信：liao542008"
+      },
+      {
+        "width": 1266,
+        "buttonLeft": 1101.0250244140625,
+        "buttonRight": 1219.2000274658203,
+        "overflow": false,
+        "author": "作者：Rios敖丙　·　微信：liao542008"
+      }
+    ]
+  }
+}

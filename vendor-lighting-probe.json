@@ -1,0 +1,21 @@
+{
+  "purpose": "Isolated runtime probe of installed GIGABYTE RGB public managed API",
+  "vendorModule": "C:/Program Files/GIGABYTE/Control Center/Lib/GBT_rgbMotherboard_UC/RgbMotherboard.dll",
+  "runtime": ".NET Framework, x64 isolated helper",
+  "observed": {
+    "moduleLoaded": true,
+    "constructorReturned": true,
+    "managedExceptionDuringInitialization": false,
+    "smbModule": "SMBCtrl.dll",
+    "smbInitializationCode": 4317,
+    "deviceName": "z890m aorus elite wifi7 ice",
+    "deviceId": 0,
+    "rgbZones": null,
+    "freeCompleted": true,
+    "colorCommandSent": false
+  },
+  "staticCorroboration": "RgbMotherboard.RGB_Motherboard.Initial compares RgbCommon.InvkSMBCtrl.uInitialed to 4317 and contains the failure message '[err_001]: SMBCtrl.dll initial fail.'",
+  "conclusion": "The installed vendor module can be loaded but did not initialize usable RGB zones in this standalone helper. Do not expose this backend as working or send color commands through it.",
+  "unknown": "Why SMBCtrl initialization fails in this helper is not established. No claim is made about permissions, missing drivers, exclusivity or firmware.",
+  "boundaries": "No firmware, BIOS persistence, calibration, generic SMBus scanning or driver installation was attempted. No vendor binaries were copied or redistributed."
+}
