@@ -1,5 +1,6 @@
 const {app,BrowserWindow,protocol,net}=require('electron');
 const path=require('node:path');const {pathToFileURL}=require('node:url');const {execFile}=require('node:child_process');const {powershellPath}=require('./diagnostics');
+const {windowOptions,configureMacDesktop}=require('./desktop-platform');
 let window,config,starting=false;
 if(process.platform==='win32')app.disableHardwareAcceleration();
 app.setPath('userData',path.join(app.getPath('temp'),'aobing-wallpaper-workers',String(process.pid)));
@@ -10,18 +11,22 @@ async function start(data){
  if(starting)return;starting=true;config=data;await app.whenReady();
  protocol.handle('aobing',request=>{const url=new URL(request.url);if(url.hostname!=='video'||decodeURIComponent(url.pathname.slice(1))!==config.item.id)return new Response('Not found',{status:404});return net.fetch(pathToFileURL(config.item.path).href,{headers:request.headers});});
  if(process.platform==='darwin')app.dock.hide();
- window=new BrowserWindow({...config.bounds,...require('./desktop-platform').windowOptions(),show:false,frame:false,skipTaskbar:true,focusable:false,resizable:false,backgroundColor:'#000000',webPreferences:{preload:path.join(__dirname,'wallpaper-preload.js'),contextIsolation:true,nodeIntegration:false,sandbox:true,backgroundThrottling:false}});
+ window=new BrowserWindow({...config.bounds,...windowOptions(),show:false,frame:false,skipTaskbar:true,focusable:false,resizable:false,backgroundColor:'#000000',webPreferences:{preload:path.join(__dirname,'wallpaper-preload.js'),contextIsolation:true,nodeIntegration:false,sandbox:true,backgroundThrottling:false}});
  window.setIgnoreMouseEvents(true);
  window.webContents.setWindowOpenHandler(()=>({action:'deny'}));window.webContents.on('will-navigate',e=>e.preventDefault());
  try{
   await window.loadFile(path.join(__dirname,'wallpaper.html'));
   await window.webContents.executeJavaScript(`window.loadWallpaper(${JSON.stringify({url:'aobing://video/'+encodeURIComponent(config.item.id),settings:config.settings,crop:config.crop})})`);
  }catch(error){throw Error('视频加载或解码失败：'+error.message);}
- const buffer=window.getNativeWindowHandle();const handle=(buffer.length===8?buffer.readBigUInt64LE():BigInt(buffer.readUInt32LE())).toString();
+ let handle;
  // Keep SetParent isolated from the controller, but also notify Chromium that
  // its native surface is shown: native SWP_SHOWWINDOW alone is insufficient.
- if(process.platform==='win32'){try{await attach(handle,config.rect);}catch(error){throw Error('桌面承载层绑定失败：'+error.message);}}
- else if(process.platform==='darwin'){require('./desktop-platform').configureMacDesktop(window);}
+ if(process.platform==='win32'){
+  const buffer=window.getNativeWindowHandle();handle=(buffer.length===8?buffer.readBigUInt64LE():BigInt(buffer.readUInt32LE())).toString();
+  try{await attach(handle,config.rect);}catch(error){throw Error('桌面承载层绑定失败：'+error.message);}
+ }else if(process.platform==='darwin'){
+  try{configureMacDesktop(window);}catch(error){throw Error('macOS 桌面承载层绑定失败：'+error.message);}
+ }
  window.showInactive();
  await window.webContents.executeJavaScript('window.waitForVideoFrame()');
  if(config.diagnostics&&process.platform==='win32'){const details=await new Promise((resolve,reject)=>execFile(powershellPath(),['-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',path.join(__dirname,'native.ps1'),'-Mode','inspect','-Handle',handle],{windowsHide:true},(e,out)=>e?reject(e):resolve(JSON.parse(out))));require('node:fs').writeFileSync(path.join(config.diagnosticDir,'native-diagnostics.json'),JSON.stringify(details,null,2));}

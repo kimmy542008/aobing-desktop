@@ -1,13 +1,13 @@
 {
   "name": "aobing-desktop",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "敖丙桌面 · 本地视频动态壁纸",
   "main": "main.js",
   "private": true,
   "scripts": {
     "start": "electron .",
     "pack": "node build-package.mjs",
-    "installer": "electron-builder --win nsis --prepackaged=release-v0.3.1/敖丙桌面-win32-x64 --publish never",
+    "installer": "electron-builder --win nsis --prepackaged=release-v0.3.2/敖丙桌面-win32-x64 --publish never",
     "test": "node --test state-store.test.js panel-frame-pump.test.js panel-crop.test.js lighting-effects.test.js desktop-platform.test.js",
     "pack:mac:intel": "node build-mac-intel.mjs"
   },
